@@ -1,0 +1,224 @@
+[
+  {
+    "id": "ai-governance-board-scorecard",
+    "accountName": "AI Governance Board Scorecard",
+    "sector": "AI_PLATFORM",
+    "executiveBuyer": "CEO · CTO · CISO",
+    "decisionWindow": "Next 30 days",
+    "urgencyScore": 86,
+    "readinessScore": 82,
+    "savingsSignalUsd": 180000,
+    "expansionSignalUsd": 320000,
+    "confidenceScore": 82,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NOW",
+    "trigger": "AI procurement and agent rollout pressure are converging.",
+    "boardAngle": "This is the cleanest trust and readiness story for the next board deck.",
+    "nextMove": "Lead with AI governance, procurement controls, and agent-readiness evidence.",
+    "companySignals": [
+      "IBM",
+      "Azure",
+      "OpenAI",
+      "Claude"
+    ],
+    "relevantSurfaces": [
+      "watsonx.kineticgain.com",
+      "board.kineticgain.com",
+      "registry.kineticgain.com"
+    ]
+  },
+  {
+    "id": "platform-margin-cleanup",
+    "accountName": "Platform Margin Cleanup",
+    "sector": "CLOUD_IDENTITY",
+    "executiveBuyer": "CFO · COO · CIO",
+    "decisionWindow": "Next 45 days",
+    "urgencyScore": 78,
+    "readinessScore": 74,
+    "savingsSignalUsd": 240000,
+    "expansionSignalUsd": 160000,
+    "confidenceScore": 76,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NOW",
+    "trigger": "Leadership can tie cost, release drag, and admin complexity into one margin story.",
+    "boardAngle": "This is the fastest CFO-readable route from platform complexity to savings.",
+    "nextMove": "Package margin leak, release readiness, and identity drift into one operator packet.",
+    "companySignals": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "Okta"
+    ],
+    "relevantSurfaces": [
+      "release.kineticgain.com",
+      "guest.kineticgain.com",
+      "protect.kineticgain.com"
+    ]
+  },
+  {
+    "id": "fintech-review-stack",
+    "accountName": "FinTech Review Stack",
+    "sector": "FINTECH",
+    "executiveBuyer": "CEO · CFO · COO",
+    "decisionWindow": "Next 30 days",
+    "urgencyScore": 82,
+    "readinessScore": 79,
+    "savingsSignalUsd": 210000,
+    "expansionSignalUsd": 260000,
+    "confidenceScore": 79,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NOW",
+    "trigger": "Payments, merchant risk, treasury, and KYC now read as one margin-plus-risk lane.",
+    "boardAngle": "FinTech is one of the strongest cost, risk, and growth stories in the estate.",
+    "nextMove": "Lead with payment exceptions, KYC refresh, merchant review, and treasury sequence.",
+    "companySignals": [
+      "Payments",
+      "KYC",
+      "Treasury",
+      "Merchant Risk"
+    ],
+    "relevantSurfaces": [
+      "payments.kineticgain.com",
+      "merchant.kineticgain.com",
+      "kyc.kineticgain.com"
+    ]
+  },
+  {
+    "id": "regulated-quality-stack",
+    "accountName": "Regulated Quality Stack",
+    "sector": "BIOTECH_DIAGNOSTICS",
+    "executiveBuyer": "COO · quality lead · operating partner",
+    "decisionWindow": "Next quarter",
+    "urgencyScore": 72,
+    "readinessScore": 76,
+    "savingsSignalUsd": 130000,
+    "expansionSignalUsd": 200000,
+    "confidenceScore": 73,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NEXT",
+    "trigger": "The regulated-infrastructure lane is now broad enough for a premium diligence or quality story.",
+    "boardAngle": "Biotech reads as disciplined regulated infrastructure, not just a niche demo cluster.",
+    "nextMove": "Bundle assay, CAPA, specimen, safety, and narrative review into one quality-market chapter.",
+    "companySignals": [
+      "GxP",
+      "CAPA",
+      "Specimen",
+      "Safety"
+    ],
+    "relevantSurfaces": [
+      "diagnostics.kineticgain.com",
+      "capa.kineticgain.com",
+      "specimen.kineticgain.com"
+    ]
+  },
+  {
+    "id": "nonprofit-trust-ops",
+    "accountName": "Nonprofit Trust Ops",
+    "sector": "NONPROFIT_FOUNDATION",
+    "executiveBuyer": "Executive director · COO · board finance chair",
+    "decisionWindow": "Next quarter",
+    "urgencyScore": 68,
+    "readinessScore": 72,
+    "savingsSignalUsd": 70000,
+    "expansionSignalUsd": 150000,
+    "confidenceScore": 69,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NEXT",
+    "trigger": "Grant, outcome, stewardship, and appeal systems now form a credible trust and reporting lane.",
+    "boardAngle": "This is more trust and reporting posture than raw savings, but the story is expanding cleanly.",
+    "nextMove": "Keep the narrative centered on trust, reporting continuity, and stewardship systems.",
+    "companySignals": [
+      "Grants",
+      "Outcomes",
+      "Stewardship",
+      "Appeals"
+    ],
+    "relevantSurfaces": [
+      "grants.kineticgain.com",
+      "outcomes.kineticgain.com",
+      "stewardship.kineticgain.com"
+    ]
+  },
+  {
+    "id": "proptech-ops-signal",
+    "accountName": "PropTech Ops Signal",
+    "sector": "PROPTECH",
+    "executiveBuyer": "COO · portfolio operator · asset lead",
+    "decisionWindow": "Watch list",
+    "urgencyScore": 61,
+    "readinessScore": 67,
+    "savingsSignalUsd": 95000,
+    "expansionSignalUsd": 145000,
+    "confidenceScore": 61,
+    "evidenceState": "STALE",
+    "windowStatus": "WATCH",
+    "trigger": "Lease, tenant, and access systems are real, but benchmark proof is still thinner than the top lanes.",
+    "boardAngle": "Interesting vertical, but not yet as sharp as trust or FinTech for a first conversation.",
+    "nextMove": "Tighten proof around lease obligation and maintenance sequence before pushing the vertical harder.",
+    "companySignals": [
+      "Lease Ops",
+      "Tenant Ops",
+      "Building Access"
+    ],
+    "relevantSurfaces": [
+      "lease.kineticgain.com",
+      "tenant.kineticgain.com",
+      "accesslog.kineticgain.com"
+    ]
+  },
+  {
+    "id": "robotics-override-safety",
+    "accountName": "Robotics Override Safety",
+    "sector": "ROBOTICS",
+    "executiveBuyer": "COO · robotics lead · safety committee",
+    "decisionWindow": "Watch list",
+    "urgencyScore": 64,
+    "readinessScore": 65,
+    "savingsSignalUsd": 60000,
+    "expansionSignalUsd": 140000,
+    "confidenceScore": 58,
+    "evidenceState": "MISSING",
+    "windowStatus": "WATCH",
+    "trigger": "The differentiation is memorable, but conviction is not yet strong enough for aggressive pursuit.",
+    "boardAngle": "Use robotics as a distinctive follow-on lane, not as the lead commercial story.",
+    "nextMove": "Strengthen signal freshness and benchmark proof before pulling robotics into the first memo.",
+    "companySignals": [
+      "Robotics",
+      "Sensors",
+      "Human Override"
+    ],
+    "relevantSurfaces": [
+      "robots.kineticgain.com",
+      "sensor.kineticgain.com",
+      "override.kineticgain.com"
+    ]
+  },
+  {
+    "id": "board-intelligence-bundle",
+    "accountName": "Board Intelligence Bundle",
+    "sector": "EXECUTIVE_INTELLIGENCE",
+    "executiveBuyer": "CEO · CFO · investor relations",
+    "decisionWindow": "Next 30 days",
+    "urgencyScore": 80,
+    "readinessScore": 84,
+    "savingsSignalUsd": 90000,
+    "expansionSignalUsd": 280000,
+    "confidenceScore": 85,
+    "evidenceState": "CURRENT",
+    "windowStatus": "NOW",
+    "trigger": "The stack now rolls from scorecards to board brief to diligence pack to registry without a gap.",
+    "boardAngle": "This is the strongest meta-story: Kinetic Gain as an executive operating system.",
+    "nextMove": "Lead the next conversation with the full executive-intelligence stack, not isolated repos.",
+    "companySignals": [
+      "Board Brief",
+      "Diligence",
+      "Registry",
+      "Vertical Brief"
+    ],
+    "relevantSurfaces": [
+      "board.kineticgain.com",
+      "diligence.kineticgain.com",
+      "registry.kineticgain.com"
+    ]
+  }
+]
