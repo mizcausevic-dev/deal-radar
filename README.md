@@ -1,46 +1,9 @@
-# Deal Radar
+> **🚫 Archived 2026-05-31 — superseded by the AI Procurement Pulse (pulse.kineticgain.com) + Vendor Renewal Decision calculator**
+>
+> Market-intelligence timing signals are better served by the published quarterly Pulse Issues + the rubric-based Vendor Renewal Decision calculator at /calculators/vendor-renewal-decision/. The standalone radar concept produced word-salad with the other timing surfaces without distinguishing buyer value.
+>
+> This repo is left public as a historical record of the exec-family expansion sweep. Use the linked successor for ongoing buyer-facing surfaces. The README content below is preserved as-was at archive time.
 
-Market-intelligence surface for timing signals, board angles, investment cases, and board-ready opportunity sequencing across the Kinetic Gain executive-intelligence estate.
+---# Deal Radar
 
-- Live: `http://radar.kineticgain.com/`
-- Status: `v0.1-shipped`
-
-## What it does
-
-- pipeline lane covering buyer, urgency, readiness, trigger, and next move
-- timing-signal view tying confidence and evidence state to relevant live surfaces
-- board-angle layer for the story leadership can carry into the next memo
-- investment-case view showing modeled savings, expansion upside, and sequence
-- reproducible CLI and static site from the same sample opportunity export
-
-## Local run
-
-```powershell
-cd deal-radar
-npm install
-npm run verify
-npm run prerender
-```
-
-Then open:
-
-- `/`
-- `/pipeline-lane`
-- `/timing-signals`
-- `/board-angles`
-- `/investment-cases`
-- `/verification`
-- `/docs`
-
-## CLI
-
-```powershell
-npx deal-radar fixtures/deal-radar.json --format summary
-npx deal-radar fixtures/deal-radar-clean.json --format json
-```
-
-## Notes
-
-- synthetic sample data only
-- board-ready operating semantics, not CRM, investor, or pipeline truth
-- footer links point to GitHub, LinkedIn, and Kinetic Gain
+Market-intelligence surface for
